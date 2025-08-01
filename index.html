@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahul Hameed M - Logistics Operations Coordinator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .skill-bar { transition: width 1s ease-in-out; }
+        .animate-fade-in { animation: fadeIn 0.8s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .section-padding { padding: 80px 0; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 bg-white/90 backdrop-blur-sm shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-xl font-bold text-gray-800">Shahul Hameed M</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-blue-600 transition-colors">About</a>
+                    <a href="#experience" class="text-gray-600 hover:text-blue-600 transition-colors">Experience</a>
+                    <a href="#skills" class="text-gray-600 hover:text-blue-600 transition-colors">Skills</a>
+                    <a href="#education" class="text-gray-600 hover:text-blue-600 transition-colors">Education</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-600 transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-600">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#home" class="block py-2 text-gray-600 hover:text-blue-600">Home</a>
+                <a href="#about" class="block py-2 text-gray-600 hover:text-blue-600">About</a>
+                <a href="#experience" class="block py-2 text-gray-600 hover:text-blue-600">Experience</a>
+                <a href="#skills" class="block py-2 text-gray-600 hover:text-blue-600">Skills</a>
+                <a href="#education" class="block py-2 text-gray-600 hover:text-blue-600">Education</a>
+                <a href="#contact" class="block py-2 text-gray-600 hover:text-blue-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg min-h-screen flex items-center justify-center text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center animate-fade-in">
+            <div class="mb-8">
+                <div class="w-32 h-32 mx-auto mb-6 bg-white/20 rounded-full flex items-center justify-center">
+                    <i class="fas fa-user text-5xl text-white"></i>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Shahul Hameed M</h1>
+                <h2 class="text-xl md:text-2xl font-light mb-6 text-blue-100">Logistics Operations Coordinator</h2>
+                <p class="text-lg mb-8 max-w-2xl mx-auto text-blue-50">
+                    Experienced logistics professional specializing in documentation management, 
+                    warehouse operations, and supply chain coordination with a proven track record 
+                    of ensuring accuracy, compliance, and operational excellence.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-colors">
+                        Get In Touch
+                    </a>
+                    <a href="#experience" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                        View Experience
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">About Me</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Professional Summary</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Experienced and detail-oriented logistics professional with a strong background in 
+                        documentation management. Proficient in handling a wide range of shipping and 
+                        supply chain documentation, ensuring accuracy, compliance, and efficiency.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Skilled in coordinating with various stakeholders, including customs authorities, 
+                        carriers, and internal teams, to facilitate smooth operations and timely delivery of goods.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center p-4 bg-blue-50 rounded-lg">
+                            <i class="fas fa-calendar-alt text-2xl text-blue-600 mb-2"></i>
+                            <div class="font-semibold text-gray-800">3+ Years</div>
+                            <div class="text-sm text-gray-600">Experience</div>
+                        </div>
+                        <div class="text-center p-4 bg-green-50 rounded-lg">
+                            <i class="fas fa-shipping-fast text-2xl text-green-600 mb-2"></i>
+                            <div class="font-semibold text-gray-800">Expert</div>
+                            <div class="text-sm text-gray-600">Logistics</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-6">Personal Details</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-blue-600 w-6"></i>
+                            <span class="text-gray-600 ml-3">Saudi Arabia - Red Sea</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-birthday-cake text-blue-600 w-6"></i>
+                            <span class="text-gray-600 ml-3">March 11, 1998</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-flag text-blue-600 w-6"></i>
+                            <span class="text-gray-600 ml-3">Indian Nationality</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-heart text-blue-600 w-6"></i>
+                            <span class="text-gray-600 ml-3">Unmarried</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-passport text-blue-600 w-6"></i>
+                            <span class="text-gray-600 ml-3">Passport: U4394319</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-padding bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Professional Experience</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="space-y-8">
+                <!-- Current Position -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800">Operations Management Specialist</h3>
+                            <h4 class="text-xl text-blue-600 font-semibold">NAQEL Express</h4>
+                            <p class="text-gray-600">Saudi Arabia</p>
+                        </div>
+                        <div class="mt-4 md:mt-0">
+                            <span class="bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-semibold">
+                                January 2025 - Present
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Efficient in managing warehouse operations, including inventory control, order fulfillment, 
+                        and logistics coordination, to ensure streamlined processes and on-time delivery. Skilled in 
+                        optimizing workflows, maintaining safety standards, and leveraging technology for operational excellence.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        I have hands-on experience in both inbound and outbound logistics operations. On the inbound side, 
+                        I handle receiving goods, checking documentation, coordinating with suppliers, and updating inventory. 
+                        For outbound, I manage order dispatch, shipment tracking, customer coordination, and ensure timely 
+                        delivery with accurate documentation. My focus is always on smooth operations, attention to detail, 
+                        and clear communication.
+                    </p>
+                </div>
+
+                <!-- Previous Position -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800">Customer Service Specialist</h3>
+                            <h4 class="text-xl text-blue-600 font-semibold">HAPAG LLOYD</h4>
+                            <p class="text-gray-600">Chennai, Tamil Nadu, India</p>
+                        </div>
+                        <div class="mt-4 md:mt-0">
+                            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold">
+                                September 2022 - March 2024
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <h5 class="text-lg font-semibold text-gray-800 mb-3">Shipping Documentation Coordinator</h5>
+                            <ul class="text-gray-600 space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                    Coordinated preparation and processing of shipping documentation for outbound shipments
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                    Tracked shipment progress and communicated with relevant parties to resolve documentation issues
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                    Managed inventory documentation including receipts, storage, and shipments
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                    Coordinated with sales teams, customers, carriers, and customs authorities
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                    Ensured document accuracy, completeness, and regulatory compliance
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h5 class="text-lg font-semibold text-gray-800 mb-3">Booking Creation & Service Delivery</h5>
+                            <ul class="text-gray-600 space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                    Managed booking requests and handled incoming booking inquiries
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                    Resolved booking conflicts and handled unexpected changes to ensure customer satisfaction
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                    Conducted periodic audits and quality checks on booking data
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                    Monitored inventory levels and conducted regular audits for accurate stock management
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Core Skills</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Technical Skills -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-8">Technical Skills</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700 font-medium">MS Excel</span>
+                                <span class="text-gray-600">95%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-3">
+                                <div class="bg-blue-600 h-3 rounded-full skill-bar" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700 font-medium">Documentation Management</span>
+                                <span class="text-gray-600">90%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-3">
+                                <div class="bg-green-600 h-3 rounded-full skill-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700 font-medium">Inventory Management</span>
+                                <span class="text-gray-600">88%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-3">
+                                <div class="bg-purple-600 h-3 rounded-full skill-bar" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700 font-medium">Process Improvement</span>
+                                <span class="text-gray-600">85%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-3">
+                                <div class="bg-orange-600 h-3 rounded-full skill-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-8">Professional Strengths</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-blue-50 p-6 rounded-xl text-center card-hover">
+                            <i class="fas fa-eye text-3xl text-blue-600 mb-4"></i>
+                            <h4 class="font-semibold text-gray-800 mb-2">Attention to Detail</h4>
+                            <p class="text-sm text-gray-600">Meticulous approach to documentation and data accuracy</p>
+                        </div>
+                        <div class="bg-green-50 p-6 rounded-xl text-center card-hover">
+                            <i class="fas fa-users text-3xl text-green-600 mb-4"></i>
+                            <h4 class="font-semibold text-gray-800 mb-2">Customer Service</h4>
+                            <p class="text-sm text-gray-600">Solution-oriented approach to client interactions</p>
+                        </div>
+                        <div class="bg-purple-50 p-6 rounded-xl text-center card-hover">
+                            <i class="fas fa-sync-alt text-3xl text-purple-600 mb-4"></i>
+                            <h4 class="font-semibold text-gray-800 mb-2">Adaptability</h4>
+                            <p class="text-sm text-gray-600">Quick to adopt new processes and technologies</p>
+                        </div>
+                        <div class="bg-orange-50 p-6 rounded-xl text-center card-hover">
+                            <i class="fas fa-clock text-3xl text-orange-600 mb-4"></i>
+                            <h4 class="font-semibold text-gray-800 mb-2">Time Management</h4>
+                            <p class="text-sm text-gray-600">Efficient prioritization and deadline management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-padding bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Education</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Master's Degree -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-graduation-cap text-2xl text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Master of Commerce</h3>
+                            <p class="text-blue-600 font-semibold">2018 - 2020</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-gray-700 font-medium">Rathinam College of Arts and Science</p>
+                        <p class="text-gray-600">Coimbatore, Tamil Nadu, India</p>
+                        <div class="flex items-center">
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-semibold">
+                                GPA: 7.9/10
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bachelor's Degree -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-university text-2xl text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Bachelor of Commerce</h3>
+                            <p class="text-green-600 font-semibold">2015 - 2018</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-gray-700 font-medium">Jamal Mohamed College of Arts and Science</p>
+                        <p class="text-gray-600">Tiruchirappalli, Tamil Nadu, India</p>
+                        <div class="flex items-center">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-semibold">
+                                GPA: 6.9/10
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Ready to bring efficiency and excellence to your logistics operations. 
+                    Let's discuss how I can contribute to your team's success.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Contact Information</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center p-4 bg-blue-50 rounded-xl">
+                            <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-briefcase text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Professional Status</h4>
+                                <p class="text-gray-600">Available for opportunities</p>
+                                <p class="text-gray-600">Open to relocation</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center p-4 bg-green-50 rounded-xl">
+                            <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Email</h4>
+                                <p class="text-gray-600">shahulrafficK982@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center p-4 bg-purple-50 rounded-xl">
+                            <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Location</h4>
+                                <p class="text-gray-600">Saudi Arabia - Red Sea</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Send a Message</h3>
+                    <form class="space-y-6" onsubmit="handleFormSubmit(event)">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Name</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Subject</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                    <div id="form-message" class="mt-4 p-4 rounded-lg hidden">
+                        <p class="text-center font-medium"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <div class="mb-8">
+                <h3 class="text-2xl font-bold mb-4">Shahul Hameed M</h3>
+                <p class="text-gray-400 mb-6">Logistics Operations Coordinator</p>
+                <div class="flex justify-center space-x-6">
+                    <a href="mailto:shahulrafficK982@gmail.com" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fas fa-envelope text-xl"></i>
+                    </a>
+                    <a href="#contact" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fas fa-user text-xl"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/shahul-hameed-1b863a282" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8">
+                <p class="text-gray-400">
+                    © 2025 Shahul Hameed M. All rights reserved. | Designed for professional excellence in logistics operations.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // Form submission handler
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const messageDiv = document.getElementById('form-message');
+            const messageParagraph = messageDiv.querySelector('p');
+            
+            // Show success message
+            messageDiv.className = 'mt-4 p-4 rounded-lg bg-green-100 border border-green-300';
+            messageParagraph.className = 'text-center font-medium text-green-800';
+            messageParagraph.textContent = 'Thank you for your message! I will get back to you soon.';
+            messageDiv.classList.remove('hidden');
+            
+            // Reset form
+            event.target.reset();
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                messageDiv.classList.add('hidden');
+            }, 5000);
+        }
+
+        // Animate skill bars when they come into view
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const skillBars = entry.target.querySelectorAll('.skill-bar');
+                    skillBars.forEach(bar => {
+                        bar.style.width = bar.style.width || '0%';
+                    });
+                }
+            });
+        }, observerOptions);
+
+        // Observe the skills section
+        const skillsSection = document.getElementById('skills');
+        if (skillsSection) {
+            observer.observe(skillsSection);
+        }
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-white/95');
+                nav.classList.remove('bg-white/90');
+            } else {
+                nav.classList.add('bg-white/90');
+                nav.classList.remove('bg-white/95');
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9685569dc35f8e11',t:'MTc1NDA1MTMzOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
